@@ -37,9 +37,9 @@ python src/color_calibration_experiment.py
 │   ├── fig3_singular_spectrum.png
 │   ├── fig4_sensitivity_tradeoff.png
 │   ├── fig5_analog_stresstest.png
-│   └── fig6_colorchecker_reconstruction.png
-│   └── image_0c8200.jpg
-│   └── image_0ce6bb.jpg
+│   ├── fig6_colorchecker_reconstruction.png
+│   ├── image_0c8200.jpg
+│   ├── image_0ce6bb.jpg
 │   └── TAN00766.ARW
 │
 ├── results/
